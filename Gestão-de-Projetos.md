@@ -7,7 +7,7 @@ A ferramenta ainda permite definir a capacidade de produção da equipe de forma
 
 **Travis**
 
-O travis é uma Ferramenta de integração continua, responsável por acompanhar as alterações de um repositório configurado. A ferramente é capaz de integrar com o Github   
+O travis é uma Ferramenta de integração continua, responsável por acompanhar as alterações de um repositório configurado. A ferramente é capaz de integrar com o Github o que possibilitará  acompanhar o processo de criação do projeto, uma vez que nosso repositório é o Github.  
 
 
 **Slack**
