@@ -12,6 +12,9 @@ Bootstrap: Será utilizado para o designe de toda a front-end do sistema.
 
 #### Links Utéis
 [Eclipse](https://eclipse.org/)
+
 [Spring](https://spring.io/)
+
 [Hibernate](http://hibernate.org/orm/)
+
 [Bootstrap](http://getbootstrap.com/)
