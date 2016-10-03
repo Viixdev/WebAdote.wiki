@@ -14,3 +14,12 @@ O travis é uma Ferramenta de integração continua, responsável por acompanhar
 
 A ferramenta Slack é uma ferramenta de comunicação capaz de padronizar e centralizar todas as comunicações do projeto.
 Outro ponto importante da ferramente é sua capacidade de integração com outras ferramentas, como o proprio taiga, dando um feedback para a equipe cadastrada das alterações que são realizadas no projeto.
+
+
+**Links Úteis**
+
+[Travis-ci](https://travis-ci.org)
+
+[Taiga](https://taiga.io/)
+
+[Slack](https://slack.com/)
