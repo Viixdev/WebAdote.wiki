@@ -1,4 +1,4 @@
-Para auxiliar no desenvolvimento do processo utilizaremos algumas ferramentas para gerenciar aS tarefas .
+Para auxiliar no desenvolvimento do processo utilizaremos algumas ferramentas para gerenciar as tarefas .
 
 **Taiga**
 
