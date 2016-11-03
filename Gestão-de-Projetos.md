@@ -15,9 +15,11 @@ O travis é uma Ferramenta de integração continua, responsável por acompanhar
 A ferramenta Slack é uma ferramenta de comunicação capaz de padronizar e centralizar todas as comunicações do projeto.
 Outro ponto importante da ferramente é sua capacidade de integração com outras ferramentas, como o próprio taiga, dando um feedback para a equipe cadastrada das alterações que são realizadas no projeto.
 
+**Planejamento de Desenvolvimento**
+
 Para melhor controlar o desenvolvimento e acompanhar as sprints de desenvolvimento criamos o planejamento de desenvolvimento, divido por suas sprints, definindo seus aspectos de importância e estimativa de produção. É possível observar também as precedências entre as histórias de usuário .
 
-
+[Plano de Desenvolvimento](https://github.com/Viixdev/WebAdote/blob/master/PLANEJAMENTO%20DE%20PRIORIDADE%20DE%20DESENVOLVIMENTO%20ADOTEWEB.xlsx?raw=true)
 
 **Links Úteis**
 
