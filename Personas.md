@@ -11,5 +11,5 @@ Patrícia poder ser usuário do tipo colaborador, compreende esse perfil  pessoa
 Ongs, abrigos e etc podem ser do tipo entidade, que compreende esse perfil projetos que tenham  interesse de resgatar animais em diversas condições e também oferecer animais para  adoção.
 Foi definido o perfil de entidade para as as ongs, abrigos e etc, para que além de ajudar com o resgate e doação de animais gerar alguns relatórios, que poderão ser utilizados para melhoria dos empregos dos recursos das entidades. 
 
-Victor pode ser usuário do tipo administrador, compreende as pessoas responsáveis por gerenciar o sistema de doações de animais.
+
 
